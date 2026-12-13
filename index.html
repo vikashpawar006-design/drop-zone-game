@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23d6ff45%22/><text x=%2250%22 y=%2270%22 text-anchor=%22middle%22 font-size=%2270%22 font-family=%22Arial%22 fill=%22%2311140f%22>D</text></svg>">
+    <title>DROP ZONE</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game"></canvas>
+
+      <div id="hud">
+        <div class="top-bar">
+          <div class="brand">DROP ZONE</div>
+          <div class="zone-status"><span class="zone-dot"></span><span id="zoneText">ZONE 01</span></div>
+          <div class="alive"><strong id="aliveCount">12</strong><span>ALIVE</span></div>
+        </div>
+
+        <div class="kill-feed" id="killFeed"></div>
+
+        <div class="crosshair">
+          <i></i><i></i><i></i><i></i><span></span>
+        </div>
+
+        <div class="bottom-left">
+          <div class="health-row">
+            <span class="health-icon">+</span>
+            <div class="health-track"><div id="healthBar"></div></div>
+            <strong id="healthValue">100</strong>
+          </div>
+          <div class="armor-track"><div></div></div>
+        </div>
+
+        <div class="bottom-right">
+          <div class="ammo">
+            <strong id="ammoValue">30</strong>
+            <span id="reserveValue">120</span>
+          </div>
+          <div class="weapon-name">VX-47 <span>AUTO</span></div>
+        </div>
+
+        <div class="zone-warning" id="zoneWarning">OUTSIDE THE SAFE ZONE</div>
+      </div>
+
+      <div id="menu" class="menu">
+        <div class="menu-card">
+          <p class="eyebrow">LAST SOLDIER STANDING</p>
+          <h1>DROP<br><em>ZONE</em></h1>
+          <p class="brief">Scavenge. Survive. Be the last one alive.</p>
+          <button id="startBtn">DEPLOY <span>→</span></button>
+          <div class="controls">
+            <span><b>WASD</b> Move</span>
+            <span><b>SHIFT</b> Sprint</span>
+            <span><b>MOUSE</b> Aim</span>
+            <span><b>LMB</b> Fire</span>
+            <span><b>R</b> Reload</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="endScreen" class="menu end-screen hidden">
+        <div class="menu-card">
+          <p class="eyebrow" id="endEyebrow">MATCH COMPLETE</p>
+          <h1 id="endTitle">VICTORY</h1>
+          <p class="brief" id="endStats"></p>
+          <button id="restartBtn">PLAY AGAIN <span>→</span></button>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
